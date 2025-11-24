@@ -1,0 +1,13 @@
+"use strict";
+let username = "Egor";
+let age = 20;
+let isActive = true;
+let anything = "Hello";
+console.log("Username:", username);
+console.log("Age:", age);
+console.log("Active:", isActive);
+console.log("Anything:", anything);
+let stringArray = ["apple", "orange", "banana"];
+let numberArray = [10, 20, 30];
+console.log("String array:", stringArray);
+console.log("Number array:", numberArray);
